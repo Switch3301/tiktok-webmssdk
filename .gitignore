@@ -1,0 +1,7 @@
+target/
+out/
+!analysis/
+*.clean.js
+samples/
+analysis/program.js
+analysis/macro-opcodes.js

@@ -1,0 +1,64 @@
+function fn_16d43() {
+    /*16d47*/ r26 = fn_16ffd/*heap=13*/;
+    /*16d47*/ r27 = fn_17027/*heap=16*/;
+    /*16d57*/ r28 = fn_16efb/*heap=26*/;
+    /*16d57*/ r40 = r28;
+    /*16d64*/ r12 = "navigator";
+    /*16d64*/ r13 = "battery";
+    /*16d64*/ vm_throw_reference_error(21, 1, 346, 13, 3, 12);
+    /*16d72*/ r8 = r12[r13];
+    /*16d82*/ r12 = "navigator";
+    /*16d82*/ r14 = "mozBattery";
+    /*16d82*/ vm_throw_reference_error(21, 1, 990, 14, 3, 12);
+    /*16d90*/ goto_L_16d9b();
+
+L_16d9b: ;
+    /*16d9b*/ r10 = r12[r14];
+    /*16da9*/ r8 = {};
+    /*16dad*/ r15 = "data";
+    /*16dad*/ r7 = r40(r10);
+    /*16dbd*/ return r8;
+    /*16dc9*/ r0 = "globalThis";
+    /*16dc9*/ r17 = "navigator";
+    /*16dc9*/ vm_throw_reference_error(28, 3, 21, 17, 1, 0);
+    /*16de3*/ r16 = "undefined";
+    /*16dfb*/ r8 = {};
+    /*16dfb*/ r7 = {};
+    /*16e01*/ r15 = "data";
+    /*16e01*/ vm_decode_defprop(15, 7, 8, 83, 5, 15);
+    /*16e0f*/ return r8;
+    /*16e15*/ r12 = "navigator";
+    /*16e15*/ r19 = "getBattery";
+    /*16e15*/ vm_throw_reference_error(21, 1, 991, 19, 5, 12);
+    /*16e2f*/ r18 = "function";
+    /*16e2f*/ r8 = r18 == r12[r19];
+    /*16e3d*/ goto_L_16e42();
+
+L_16e42: ;
+    /*16e4c*/ r38 = 93869 /* 0x16ead */;
+    /*16e57*/ r12 = "navigator";
+    /*16e57*/ r19 = "getBattery";
+    /*16e57*/ vm_throw_reference_error(21, 1, 991, 19, 5, 12);
+    /*16e65*/ r12 = "navigator";
+    /*16e73*/ r20 = "then";
+    /*16e73*/ r7 = r12[r19].call(r12, );
+    /*16e81*/ r7 = r7[r20].call(r7, r26);
+    /*16e91*/ r21 = "catch";
+    /*16e91*/ r8 = r7[r21];
+    /*16e9f*/ r9 = r8.call(r7, r27);
+    /*16e9f*/ return r9;
+    /*16ead*/ vm_catch_pop(11);
+    /*16eb1*/ r9 = {};
+    /*16eb1*/ r8 = {};
+    /*16eb7*/ r15 = "data";
+    /*16eb7*/ vm_decode_defprop(15, 8, 9, 83, 5, 15);
+    /*16ec5*/ r23 = "err";
+    /*16ec5*/ r7 = {};
+    /*16ecf*/ r24 = "type";
+    /*16ecf*/ r25 = "d_b";
+    /*16ecf*/ vm_decode_dual_key(80, 347, 25, 5, 3, 24);
+    /*16edd*/ r22 = "error";
+    /*16edd*/ vm_decode_defprop(7, 5, 24, 25, 23, 22, 11, 92);
+    /*16eef*/ return r9;
+}
+

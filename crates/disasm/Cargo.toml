@@ -1,0 +1,19 @@
+[package]
+name = "disasm"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+oxc_allocator = "0.62.0"
+oxc_ast = "0.62.0"
+oxc_ast_visit = "0.62.0"
+oxc_parser = "0.62.0"
+oxc_span = "0.62.0"
+oxc_syntax = "0.62.0"
+anyhow = "1"
+flate2 = "1"
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+

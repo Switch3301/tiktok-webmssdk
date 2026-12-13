@@ -1,0 +1,50 @@
+function fn_f060() {
+    /*f060*/ r11 = ARGS[0];
+    /*f060*/ r12 = ARGS[1];
+    /*f068*/ r13 = ARGS[2];
+    /*f068*/ r14 = ARGS[3];
+    /*f070*/ r30 = 0;
+    /*f070*/ r31 = 1;
+    /*f078*/ r32 = fn_f24d/*heap=31*/;
+    /*f078*/ r33 = fn_f24f/*heap=38*/;
+    /*f088*/ vm_parent_scope_dual_access(1, 1, 936, 48, 1111, 47);
+    /*f094*/ vm_parent_scope_dual_access(1, 1, 1112, 50, 1113, 49);
+    /*f0a0*/ vm_parent_scope_dual_access(1, 1, 1114, 52, 1104, 51);
+    /*f0ac*/ vm_parent_scope_dual_access(1, 1, 1115, 54, 1116, 53);
+    /*f0b8*/ vm_parent_scope_dual_access(1, 1, 1117, 56, 1118, 55);
+    /*f0c4*/ r15 = r47.__ac_testid;
+    /*f0d2*/ r16 = r32(r11);
+    /*f0e2*/ r23 = "";
+    /*f104*/ r22 = "__ac_testid";
+    /*f116*/ r16 = r48(r16, [r22, r15]);
+    /*f116*/ goto_L_f125();
+
+L_f125: ;
+    /*f125*/ r17 = r49(r16);
+    /*f12f*/ r10 = r50();
+    /*f12f*/ r7 = r51();
+    /*f13d*/ r18 = r52(r17);
+    /*f13d*/ r10 = r33(r11);
+    /*f153*/ r10 = r53({}, r14);
+    /*f15f*/ r9 = {};
+    /*f15f*/ r8 = {};
+    /*f165*/ r24 = "location";
+    /*f165*/ r7 = r54();
+    /*f173*/ vm_define_property(24, 8, 7);
+    /*f17b*/ r19 = r53(r10, r9, r8);
+    /*f189*/ r8 = ["X-Dynosaur"];
+    /*f199*/ r7 = r55(r18, r13, r19);
+    /*f1a7*/ r8.push(r7);
+    /*f1ad*/ r20 = r48(r16, r8);
+    /*f1b9*/ r8 = [];
+    /*f1c3*/ r26 = "msToken";
+    /*f1c3*/ r8.push(r26);
+    /*f1cf*/ r8.push(r47[r26]);
+    /*f1db*/ r20 = r48(r20, r8);
+    /*f1e7*/ r7 = r49(r20);
+    /*f1f1*/ r21 = r56(r7, r12, r30, r19);
+    /*f219*/ r20 = r48(r20, ["X-Bogus", "1"]);
+    /*f237*/ r20 = r48(r20, ["X-Gnarly", r21]);
+    /*f247*/ return r20;
+}
+

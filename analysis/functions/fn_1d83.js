@@ -1,0 +1,44 @@
+function fn_1d83() {
+    /*1d83*/ r28 = 48;
+    /*1d83*/ r29 = 16;
+    /*1d8b*/ r30 = 2;
+    /*1d8b*/ r31 = 12;
+    /*1d93*/ r32 = 1;
+    /*1d93*/ r33 = 8;
+    /*1d9b*/ r34 = 0;
+    /*1da5*/ r10 = "document";
+    /*1da5*/ r11 = "createElement";
+    /*1da5*/ vm_throw_reference_error(25, 1, 97, 11, 1, 10);
+    /*1db3*/ r10 = "document";
+    /*1db3*/ r7 = r10[r11];
+    /*1dc1*/ r12 = "canvas";
+    /*1dc1*/ r8 = r7.call(r10, r12);
+    /*1dd1*/ r13 = "width";
+    /*1dd1*/ vm_member_assign(13, 157, 8, 1, 28, 13, 7);
+    /*1de1*/ r14 = "height";
+    /*1de1*/ vm_member_assign(14, 158, 8, 1, 29, 14, 7);
+    /*1df1*/ r15 = "getContext";
+    /*1df1*/ r7 = r8[r15];
+    /*1dff*/ r16 = "2d";
+    /*1dff*/ r9 = r7.call(r8, r16);
+    /*1e0f*/ r18 = "font";
+    /*1e0f*/ r17 = "14px serif";
+    /*1e0f*/ vm_decode_dual_key(160, 161, 17, 1, 5, 18);
+    /*1e1d*/ r19 = "fillText";
+    /*1e1d*/ vm_member_assign(7, 19, 9, 3, 162, 17, 18);
+    /*1e2d*/ r20 = "\u{9f98}\u{e11}\u{e20}\u{acbd}";
+    /*1e3b*/ r21 = "shadowBlur";
+    /*1e3b*/ r7 = r9[r19].call(r9, r20, r30, r31);
+    /*1e4f*/ r22 = "showOffsetX";
+    /*1e4f*/ vm_member_assign(7, 22, 9, 5, 165, 30, 21);
+    /*1e5f*/ r24 = "showColor";
+    /*1e5f*/ vm_member_assign(7, 24, 9, 1, 166, 32, 22);
+    /*1e6f*/ r23 = "lime";
+    /*1e6f*/ vm_member_assign(23, 167, 9, 3, 23, 24, 7);
+    /*1e8d*/ r7 = r9.arc(r33, r33, r33, r34, r30);
+    /*1ead*/ r7 = r9.stroke();
+    /*1ebb*/ r7 = r8.toDataURL();
+    /*1ec9*/ r7 = r37(r7);
+    /*1ec9*/ return r7;
+}
+

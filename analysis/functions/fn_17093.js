@@ -1,0 +1,56 @@
+function fn_17093() {
+    /*17093*/ r35 = undefined;
+    /*17093*/ r36 = undefined;
+    /*17099*/ r37 = ARGS[0];
+    /*170a0*/ r23 = 1;
+    /*170a0*/ r24 = 0;
+    /*170a8*/ r25 = fn_171ec/*heap=21*/;
+    /*170a8*/ r26 = fn_17293/*heap=12*/;
+    /*170b8*/ r12 = "function";
+    /*170b8*/ r7 = r12;
+    /*170c4*/ r10 = "window";
+    /*170c4*/ r13 = "";
+    /*170c4*/ vm_throw_reference_error(84, 5, 127, 13, 3, 10);
+    /*170d2*/ r8 = r10[r13];
+    /*170de*/ r12 = "function";
+    /*170f6*/ r22 = "data";
+    /*170f6*/ r7 = {};
+    /*17100*/ vm_define_property(22, 7, 24);
+    /*17108*/ r7 = r37(r7);
+    /*17108*/ goto_L_17115();
+
+L_17115: ;
+    /*17115*/ return undefined;
+    /*1711b*/ r31 = 94665 /* 0x171c9 */;
+    /*17126*/ r10 = "window";
+    /*17126*/ r13 = "";
+    /*17126*/ vm_throw_reference_error(84, 5, 127, 13, 3, 10);
+    /*17134*/ r7 = r10[r13];
+    /*1713c*/ r36 = new r7();
+    /*17142*/ r11 = "document";
+    /*17142*/ r14 = "createElement";
+    /*17142*/ vm_throw_reference_error(25, 1, 97, 14, 1, 11);
+    /*17150*/ r11 = "document";
+    /*1715e*/ r15 = "canvas";
+    /*1715e*/ r7 = r11[r14].call(r11, r15);
+    /*1716e*/ r16 = "getContext";
+    /*1716e*/ r8 = r7[r16];
+    /*1717c*/ r17 = "2d";
+    /*1717c*/ r35 = r8.call(r7, r17);
+    /*1718c*/ r18 = "onload";
+    /*1718c*/ vm_member_assign(18, 270, 36, 5, 25, 18, 7);
+    /*1719c*/ r19 = "onerror";
+    /*1719c*/ vm_member_assign(19, 269, 36, 3, 26, 19, 7);
+    /*171ac*/ r21 = "src";
+    /*171ac*/ r20 = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+    /*171ac*/ vm_decode_dual_key(268, 997, 20, 1, 1, 21);
+    /*171ba*/ vm_member_assign(21, 20, 36, 7);
+    /*171c4*/ goto_L_17115();
+    /*171c9*/ vm_catch_pop(9);
+    /*171cd*/ r22 = "data";
+    /*171cd*/ r7 = {};
+    /*171d7*/ vm_define_property(22, 7, 23);
+    /*171df*/ r7 = r37(r7);
+    /*171df*/ goto_L_17115();
+}
+

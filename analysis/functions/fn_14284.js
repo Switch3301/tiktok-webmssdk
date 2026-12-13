@@ -1,0 +1,43 @@
+function fn_14284() {
+    /*14284*/ r27 = 2;
+    /*14284*/ r28 = 0;
+    /*1428c*/ r29 = 1;
+    /*14296*/ r14 = "document";
+    /*14296*/ vm_parent_scope_access(14, 2, 25, 1171, 34, 1);
+    /*142a3*/ r16 = "createElement";
+    /*142a3*/ r8 = r14[r16];
+    /*142b1*/ r14 = "document";
+    /*142b1*/ r17 = "iframe";
+    /*142b1*/ vm_throw_reference_error(25, 1, 424, 17, 3, 14);
+    /*142bf*/ r19 = "style";
+    /*142bf*/ r9 = r8.call(r14, r17);
+    /*142cf*/ r20 = "display";
+    /*142cf*/ r7 = r9[r19];
+    /*142dd*/ r18 = "none";
+    /*142dd*/ vm_member_assign(18, 359, 7, 1, 18, 20, 8);
+    /*142ed*/ r14 = "document";
+    /*142ed*/ r21 = "body";
+    /*142ed*/ vm_throw_reference_error(25, 1, 220, 21, 1, 14);
+    /*142fb*/ r22 = "appendChild";
+    /*142fb*/ r7 = r14[r21];
+    /*14309*/ r8 = r7[r22];
+    /*14309*/ r7 = r8.call(r7, r9);
+    /*14319*/ r15 = "Object";
+    /*14319*/ r23 = "getOwnPropertyNames";
+    /*14319*/ vm_throw_reference_error(72, 5, 601, 23, 1, 15);
+    /*14327*/ r8 = r15[r23];
+    /*14335*/ r15 = "Object";
+    /*14343*/ r24 = "contentWindow";
+    /*14343*/ r10 = r8.call(r15, r9.contentWindow);
+    /*14353*/ r7 = r9[r24];
+    /*14353*/ r8 = r34(r7, r10);
+    /*14365*/ r11 = r33(r8, r27);
+    /*14371*/ r12 = r11[r28];
+    /*14371*/ r13 = r11[r29];
+    /*1437f*/ r14 = "document";
+    /*1437f*/ r21 = "body";
+    /*1437f*/ vm_throw_reference_error(25, 1, 220, 21, 1, 14);
+    /*1439b*/ r8 = r14[r21].removeChild(r9);
+    /*143c7*/ return [r10.length, r12, r13];
+}
+

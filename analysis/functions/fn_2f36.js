@@ -1,0 +1,62 @@
+function fn_2f36() {
+    /*2f36*/ r11 = ARGS[0];
+    /*2f36*/ r12 = ARGS[1];
+    /*2f3e*/ r13 = ARGS[2];
+    /*2f3e*/ r14 = ARGS[3];
+    /*2f46*/ r26 = 1;
+    /*2f46*/ r27 = 2;
+    /*2f4e*/ r28 = 0;
+    /*2f53*/ goto_L_2f58();
+
+L_2f58: ;
+    /*2f62*/ r8 = r13 - r26;
+    /*2f6a*/ r7 = r12 < r8;
+    /*2f7a*/ r17 = "Math";
+    /*2f7a*/ r19 = "floor";
+    /*2f7a*/ vm_throw_reference_error(31, 1, 34, 19, 1, 17);
+    /*2f88*/ r7 = r17[r19];
+    /*2f9c*/ r8 = (r12 + r13) / r27;
+    /*2fa4*/ r17 = "Math";
+    /*2fa4*/ r15 = r7.call(r17, r8);
+    /*2fb4*/ r18 = "window";
+    /*2fb4*/ r20 = "matchMedia";
+    /*2fb4*/ vm_throw_reference_error(84, 5, 209, 20, 5, 18);
+    /*2fc2*/ r7 = r18[r20];
+    /*2fd0*/ r22 = "concat";
+    /*2fd0*/ r8 = "("[r22];
+    /*2fde*/ r21 = "(";
+    /*2fde*/ r23 = ": ";
+    /*2fde*/ vm_decode_dual_key(210, 211, 23, 3, 3, 21);
+    /*2fec*/ r8 = r8.call(r21, r11, r23);
+    /*2ffe*/ r8 = r8.concat(r15);
+    /*300e*/ r22 = "concat";
+    /*300e*/ r9 = r8[r22];
+    /*301c*/ r24 = ")";
+    /*301c*/ r8 = r9.call(r8, r14, r24);
+    /*302e*/ r7 = r7.call("window", r8);
+    /*303e*/ r25 = "matches";
+    /*304c*/ r16 = r7[r25];
+    /*3060*/ return -r26;
+    /*3066*/ return r15;
+    /*306c*/ r8 = true;
+    /*3076*/ r7 = r8 === r16;
+    /*3086*/ r18 = "window";
+    /*3086*/ r20 = "matchMedia";
+    /*3086*/ vm_throw_reference_error(84, 5, 209, 20, 5, 18);
+    /*3094*/ r7 = r18[r20];
+    /*30a2*/ r22 = "concat";
+    /*30a2*/ r8 = "("[r22];
+    /*30b0*/ r21 = "(";
+    /*30b0*/ r23 = ": ";
+    /*30b0*/ vm_decode_dual_key(210, 211, 23, 3, 3, 21);
+    /*30be*/ r8 = r8.call(r21, r11, r23);
+    /*30e4*/ r8 = r8.concat(r15 - r26);
+    /*3102*/ r8 = r8.concat(r14, ")");
+    /*3114*/ r7 = r7.call("window", r8);
+    /*3130*/ goto_L_3135();
+
+L_3135: ;
+    /*313f*/ goto_L_2f58();
+    /*3148*/ goto_L_2f58();
+}
+

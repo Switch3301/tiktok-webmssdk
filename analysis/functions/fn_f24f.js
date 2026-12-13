@@ -1,0 +1,54 @@
+function fn_f24f() {
+    /*f24f*/ r10 = ARGS[0];
+    /*f24f*/ r28 = 0;
+    /*f257*/ r29 = 100;
+    /*f257*/ r30 = fn_f3bf/*heap=29*/;
+    /*f263*/ vm_parent_scope_dual_access(2, 2, 950, 39, 985, 38);
+    /*f26f*/ r13 = "undefined";
+    /*f26f*/ vm_parent_scope_access(1, 13, 2, 914, 27, 40);
+    /*f27c*/ r0 = "globalThis";
+    /*f27c*/ r7 = r13;
+    /*f288*/ r14 = "URL";
+    /*f288*/ r8 = null[r14];
+    /*f296*/ r13 = "undefined";
+    /*f296*/ vm_decode_key(8, 8, 13, 1, 27);
+
+L_f2b2: ;
+    /*f2b2*/ return undefined;
+    /*f2b8*/ r34 = 62318;
+    /*f2c3*/ r11 = r30(r10);
+    /*f2c3*/ r7 = {};
+    /*f2cf*/ r17 = "origin";
+    /*f2cf*/ r9 = r11[r17];
+    /*f2dd*/ r18 = "slice";
+    /*f2dd*/ r8 = r9[r18];
+    /*f2eb*/ r16 = "domain";
+    /*f2eb*/ r9 = r8.call(r9, r28, r29);
+    /*f2fd*/ r20 = "pathname";
+    /*f2fd*/ vm_decode_defprop(235, 7, 9, 1, 16, 20);
+    /*f30b*/ r18 = "slice";
+    /*f30b*/ r8 = r11[r20];
+    /*f319*/ r9 = r8[r18];
+    /*f319*/ r8 = r9.call(r8, r28, r29);
+    /*f32b*/ r19 = "path";
+    /*f32b*/ vm_decode_defprop(19, 8, 7, 688, 1, 19);
+    /*f339*/ r21 = "slardarConfig";
+    /*f347*/ r22 = "customEventReportRatio";
+    /*f347*/ r8 = r39[r21][r22];
+    /*f355*/ r15 = "signURL";
+    /*f355*/ r7 = r38(r15, r7, r8);
+    /*f369*/ goto_L_f2b2();
+    /*f36e*/ vm_catch_pop(12);
+    /*f372*/ r23 = "slardarErrs";
+    /*f372*/ r9 = r40[r23];
+    /*f380*/ r24 = "push";
+    /*f380*/ r7 = r9[r24];
+    /*f38e*/ r25 = "err";
+    /*f38e*/ r8 = {};
+    /*f398*/ r26 = "type";
+    /*f398*/ r27 = "s_sl";
+    /*f398*/ vm_decode_dual_key(80, 691, 27, 5, 3, 26);
+    /*f3a6*/ r7 = r7.call(r9, r8);
+    /*f3ba*/ goto_L_f2b2();
+}
+
